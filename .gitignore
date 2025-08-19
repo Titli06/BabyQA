@@ -1,0 +1,20 @@
+# Virtual Environment
+venv/
+
+# Environment variables file
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+
+# IDE and OS files
+.vscode/
+.idea/
+*.DS_Store
+
+# Local model cache (adjust if you used a different path)
+D:/huggingface_cache/
+
+# Temporary audio file
+audio.wav
